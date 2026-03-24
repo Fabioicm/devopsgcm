@@ -2,7 +2,7 @@
 - hosts: all
   become: yes
   tasks:
-    - name: Install do Git
+    - name: Install do Git na maquina controle
       ansible.builtin.apt:
         name: apache2
         state: present
